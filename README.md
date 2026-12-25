@@ -66,7 +66,9 @@ If you find this work useful for your research, please cite our paper:
   title={Lingometer: On-Device Personal Speech Word Counting System},
   author={Kim, Yuhwan and Lee, Junghun and Kim, Baekho and Ka, Hyun W.},
   booktitle={Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
-  year={2026}
+  pages={16837--16841},
+  year={2026},
+  doi={10.1109/ICASSP55912.2026.11462907}
 }
 ```
 
