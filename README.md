@@ -4,7 +4,9 @@
 
 > This repository contains the official implementation of the paper:
 >
-> [**LINGOMETER: ON-DEVICE PERSONAL SPEECH WORD COUNTING SYSTEM**](https://ieeexplore.ieee.org/document/11462907) Published in the *IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2026*
+> [**LINGOMETER: ON-DEVICE PERSONAL SPEECH WORD COUNTING SYSTEM**](https://ieeexplore.ieee.org/document/11462907)
+>
+> Published in the *IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2026*
 >
 > **Authors:** Yuhwan Kim*, Junghun Lee*, Baekho Kim, and Hyun W. Ka
 >
